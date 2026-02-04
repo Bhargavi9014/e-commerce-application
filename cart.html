@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cart</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h2 class="page-title">My Cart</h2>
+    <div class="cart-page">
+        <div class="login-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Qty</th>
+                        <th>Total</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="cartTable"></tbody>
+            </table>
+            <h3 id="grandTotal"></h3>
+            <button onclick="checkout()">Checkout</button>
+        </div>
+    </div>
+
+    <div class="back-link">
+        <a href="user.html">← Back to Shop</a>
+    </div>
+
+    <script src="js/cart.js"></script>
+</body>
+</html>
